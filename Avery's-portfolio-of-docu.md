@@ -1,4 +1,6 @@
 # 我的文章標題
+1. [標題1](#Title-of-my-document)
+2. [子標題](#My-topic-subtitle)
 ## 我的文章子標題
 ### 文章內容
 
